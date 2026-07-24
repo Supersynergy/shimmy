@@ -1,3 +1,15 @@
+> ## 🛠️ This is a working-build fork
+>
+> Upstream `cargo install shimmy` (2.3.0/2.3.1) is broken for everyone — two independent bugs (stale `airframe-observe` publish + a call to a never-published airframe API). This fork carries the minimal fixes so 2.3.x actually builds and runs. Details + patches: [upstream issue #212](https://github.com/Michael-A-Kuykendall/shimmy/issues/212).
+>
+> **Install the working build (one line):**
+>
+> ```bash
+> cargo install --git https://github.com/Supersynergy/shimmy --branch fix/build-2.3.x-complete shimmy
+> ```
+>
+> Or grab a prebuilt **macos-arm64** binary from [Releases](https://github.com/Supersynergy/shimmy/releases). Once the upstream fixes land, use upstream directly — this fork exists only to unblock 2.3.x today.
+
 <div align="center">
   <img src="assets/shimmy-logo.png" alt="Shimmy Logo" width="300" height="auto" />
 
