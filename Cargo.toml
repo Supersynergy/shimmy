@@ -108,3 +108,6 @@ harness = false
 
 [workspace]
 
+
+[patch.crates-io]
+airframe-observe = { git = "https://github.com/Michael-A-Kuykendall/airframe" }
